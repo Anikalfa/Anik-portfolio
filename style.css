@@ -2035,3 +2035,11 @@ body{background:#fff;color:var(--clr-text)}
     }
 }
 
+
+/* Keep the sticky header clean while scrolling. */
+#header.scrolled {
+    background: var(--clr-bg);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
+}
