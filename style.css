@@ -1,11 +1,11 @@
 /* =====================================================
-   MODERN PORTFOLIO â€” STYLE.CSS
-   Design: Dark glassmorphism Â· Gradient accents Â· Smooth animations
+   MODERN PORTFOLIO — STYLE.CSS
+   Design: Dark glassmorphism · Gradient accents · Smooth animations
    ===================================================== */
 
-/* â”€â”€â”€ Google Font Import handled via HTML â”€â”€â”€ */
+/* ─── Google Font Import handled via HTML ─── */
 
-/* â”€â”€â”€ Design Tokens â”€â”€â”€ */
+/* ─── Design Tokens ─── */
 :root {
     /* Palette */
     --clr-bg: #080c14;
@@ -56,7 +56,7 @@
     --shadow-glow: 0 0 40px rgba(108, 99, 255, 0.12);
 }
 
-/* â”€â”€â”€ Reset & Base â”€â”€â”€ */
+/* ─── Reset & Base ─── */
 *,
 *::before,
 *::after {
@@ -104,7 +104,7 @@ ol {
     list-style: none;
 }
 
-/* â”€â”€â”€ Noise Overlay â”€â”€â”€ */
+/* ─── Noise Overlay ─── */
 .noise-overlay {
     position: fixed;
     inset: 0;
@@ -114,7 +114,7 @@ ol {
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* â”€â”€â”€ Container â”€â”€â”€ */
+/* ─── Container ─── */
 .container {
     width: 100%;
     max-width: var(--container-max);
@@ -124,7 +124,7 @@ ol {
     z-index: 1;
 }
 
-/* â”€â”€â”€ Glass Card â”€â”€â”€ */
+/* ─── Glass Card ─── */
 .glass-card {
     background: var(--clr-glass);
     border: 1px solid var(--clr-glass-border);
@@ -134,7 +134,7 @@ ol {
     box-shadow: var(--shadow-card);
 }
 
-/* â”€â”€â”€ Gradient Text â”€â”€â”€ */
+/* ─── Gradient Text ─── */
 .gradient-text {
     background: var(--grad-text);
     -webkit-background-clip: text;
@@ -142,7 +142,7 @@ ol {
     background-clip: text;
 }
 
-/* â”€â”€â”€ Scroll reveal â”€â”€â”€ */
+/* ─── Scroll reveal ─── */
 .reveal {
     opacity: 0;
     transform: translateY(30px);
@@ -154,7 +154,7 @@ ol {
     transform: translateY(0);
 }
 
-/* â”€â”€â”€ Buttons â”€â”€â”€ */
+/* ─── Buttons ─── */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -211,7 +211,7 @@ ol {
     justify-content: center;
 }
 
-/* â”€â”€â”€ Chips â”€â”€â”€ */
+/* ─── Chips ─── */
 .chip {
     display: inline-flex;
     align-items: center;
@@ -226,7 +226,7 @@ ol {
     letter-spacing: 0.02em;
 }
 
-/* â”€â”€â”€ Section Common â”€â”€â”€ */
+/* ─── Section Common ─── */
 .section {
     padding: var(--section-py) 0;
     position: relative;
@@ -267,7 +267,7 @@ ol {
     color: var(--clr-text);
 }
 
-/* â”€â”€â”€ NAVIGATION â”€â”€â”€ */
+/* ─── NAVIGATION ─── */
 #header {
     position: fixed;
     top: 0;
@@ -278,14 +278,14 @@ ol {
 }
 
 #header.scrolled {
-    background: rgba(8, 12, 20, 0.85);
-    backdrop-filter: var(--blur);
-    -webkit-backdrop-filter: var(--blur);
-    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05);
+    background: var(--clr-bg);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
 }
 
 [data-theme="light"] #header.scrolled {
-    background: rgba(240, 242, 248, 0.85);
+    background: var(--clr-bg);
 }
 
 .nav-container {
@@ -404,7 +404,7 @@ ol {
     transform: translateY(-7px) rotate(-45deg);
 }
 
-/* â”€â”€â”€ HERO â”€â”€â”€ */
+/* ─── HERO ─── */
 .hero-section {
     min-height: 100vh;
     display: flex;
@@ -650,7 +650,7 @@ ol {
     margin-top: 8px;
 }
 
-/* â”€â”€â”€ Chip link (clickable chip) â”€â”€â”€ */
+/* ─── Chip link (clickable chip) ─── */
 .chip-link {
     display: inline-flex;
     align-items: center;
@@ -672,12 +672,12 @@ ol {
     border-color: var(--clr-accent-2);
 }
 
-/* â”€â”€â”€ Research section â”€â”€â”€ */
+/* ─── Research section ─── */
 .research-section {
     background: linear-gradient(180deg, var(--clr-bg) 0%, rgba(0, 212, 170, 0.03) 100%);
 }
 
-/* â”€â”€â”€ Awards section â”€â”€â”€ */
+/* ─── Awards section ─── */
 .awards-section {
     background: var(--clr-bg);
 }
@@ -719,7 +719,7 @@ ol {
     line-height: 1.7;
 }
 
-/* â”€â”€â”€ ABOUT â”€â”€â”€ */
+/* ─── ABOUT ─── */
 .about-section {
     background: var(--clr-bg);
 }
@@ -895,12 +895,12 @@ ol {
     color: var(--clr-text-muted);
 }
 
-/* â”€â”€â”€ EDUCATION â”€â”€â”€ */
+/* ─── EDUCATION ─── */
 .education-section {
     background: linear-gradient(180deg, var(--clr-bg) 0%, rgba(108, 99, 255, 0.03) 100%);
 }
 
-/* â”€â”€â”€ TIMELINE â”€â”€â”€ */
+/* ─── TIMELINE ─── */
 .timeline {
     position: relative;
     display: flex;
@@ -992,7 +992,7 @@ ol {
     gap: 8px;
 }
 
-/* â”€â”€â”€ SKILLS â”€â”€â”€ */
+/* ─── SKILLS ─── */
 .skills-section {
     background: var(--clr-bg);
 }
@@ -1090,7 +1090,7 @@ ol {
 .skill-linux { background-color: #fcc624; color: #000000; }
 .skill-linux i { color: #000000; }
 .skill-postman { background-color: #ff6c37; }
-/* â”€â”€â”€ PROJECTS â”€â”€â”€ */
+/* ─── PROJECTS ─── */
 .projects-section {
     background: linear-gradient(180deg, var(--clr-bg) 0%, rgba(0, 212, 170, 0.03) 100%);
 }
@@ -1300,7 +1300,7 @@ ol {
     transform: translateY(-1px);
 }
 
-/* â”€â”€ Custom Styled Project Cards â”€â”€ */
+/* ── Custom Styled Project Cards ── */
 .project-card {
     position: relative;
     background: rgba(11, 15, 25, 0.85); /* Dark background matching screenshot */
@@ -1442,7 +1442,7 @@ ol {
 }
 
 
-/* â”€â”€â”€ MODAL â”€â”€â”€ */
+/* ─── MODAL ─── */
 .modal {
     position: fixed;
     inset: 0;
@@ -1531,12 +1531,12 @@ ol {
     margin-bottom: 24px;
 }
 
-/* â”€â”€â”€ EXPERIENCE â”€â”€â”€ */
+/* ─── EXPERIENCE ─── */
 .experience-section {
     background: var(--clr-bg);
 }
 
-/* â”€â”€â”€ CONTACT â”€â”€â”€ */
+/* ─── CONTACT ─── */
 .contact-section {
     background: linear-gradient(180deg, var(--clr-bg) 0%, rgba(108, 99, 255, 0.04) 100%);
 }
@@ -1678,7 +1678,7 @@ ol {
     font-weight: 500;
 }
 
-/* â”€â”€â”€ FOOTER â”€â”€â”€ */
+/* ─── FOOTER ─── */
 .site-footer {
     padding: 40px 0;
     border-top: 1px solid var(--clr-glass-border);
@@ -1718,7 +1718,7 @@ ol {
     color: var(--clr-accent);
 }
 
-/* â”€â”€â”€ RESPONSIVE â”€â”€â”€ */
+/* ─── RESPONSIVE ─── */
 @media (max-width: 900px) {
     .about-grid {
         display: flex;
@@ -1853,7 +1853,7 @@ ol {
     }
 }
 
-/* â”€â”€â”€ Scroll progress bar â”€â”€â”€ */
+/* ─── Scroll progress bar ─── */
 #scroll-progress {
     position: fixed;
     top: 0;
@@ -1866,7 +1866,7 @@ ol {
     box-shadow: 0 0 10px rgba(108, 99, 255, 0.6);
 }
 
-/* â”€â”€â”€ Custom scrollbar â”€â”€â”€ */
+/* ─── Custom scrollbar ─── */
 ::-webkit-scrollbar {
     width: 6px;
 }
@@ -1913,6 +1913,19 @@ body{background:#fff;color:var(--clr-text)}
     color: #66717d !important;
     border-radius: 0;
     padding-inline: 8px;
+}
+
+/* Use restrained text labels instead of decorative emoji. */
+.project-card-icon,
+.highlight-icon,
+.award-icon,
+.contact-link-icon,
+.theme-icon {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 .nav-cv-link:hover {
@@ -2033,13 +2046,4 @@ body{background:#fff;color:var(--clr-text)}
         width: 100%;
         justify-content: center;
     }
-}
-
-
-/* Keep the sticky header clean while scrolling. */
-#header.scrolled {
-    background: var(--clr-bg);
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    box-shadow: none;
 }
